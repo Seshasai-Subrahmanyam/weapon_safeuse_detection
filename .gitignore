@@ -1,0 +1,9 @@
+.venv
+__pycache__
+
+src/detectors/__pycache__/
+src/fusion/__pycache__/
+src/utils/__pycache__/
+./src/detectors/__pycache__/
+./src/fusion/__pycache__/
+./src/utils/__pycache__/
